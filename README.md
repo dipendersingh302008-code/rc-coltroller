@@ -1,73 +1,83 @@
 
-# RC Transmitter
+# RC TRANSMITTER
 
-A custom RC transmitter project designed to explore
-wireless communication, embedded systems, and PCB design.
+### Custom Bluetooth-Based RC Controller
+This project explores wireless communication, embedded systems, joystick-based control, and custom PCB development using an Arduino Micro and an HC-05 Bluetooth module.
 
-## Overview
+## Demo Video
 
-This project focuses on the development of a handheld
-remote controller for educational robotics projects.
+▶️ [Watch Demo Video](https://www.youtube.com/watch?v=V8yJ1Ykf5eI&feature=youtu.be)
 
-## Project Goals
+## Lapse Link
 
-- Compact and user-friendly design
-- Custom PCB development
-- Wireless communication
-- Joystick-based user interface
-- Portable enclosure design
+▶️ [Development Timelapse](https://lapse.hackclub.com/timelapse/9Mbeb1iOmYGu)
 
-## Hardware
+## Project
 
-| Component | Details |
-|-----------|---------|
-| Microcontroller | TBD |
-| Wireless Module | TBD |
-| Joysticks | TBD |
-| Battery | TBD |
-| PCB | Custom designed |
+### 3D PCB Representation
 
-## Project Structure
+![RC Controller 3D PCB](Image/3d.png)
 
-    RC-Transmitter/
-    ├── Hardware/
-    ├── Firmware/
-    ├── Images/
-    ├── BOM.csv
-    └── README.md
+### PCB Layout
 
-## PCB Design
+![RC Controller PCB Layout](Image/layout.png)
 
-The project explores schematic design, component
-placement, PCB layout, and hardware documentation.
+### Circuit Schematic
 
-## Bill of Materials
+![RC Controller Schematic](Image/semathic.png)
 
-Component details, quantities, prices, and purchase
-links will be documented in `BOM.csv`.
+## Repository Structure
 
-## Project Images
+| Folder/File | Description |
+|---|---|
+| BOM/ | Bill of Materials |
+| Gerber File/ | PCB manufacturing files |
+| Image/ | PCB layout, schematic and 3D render |
+| OBJ File/ | Intended 3D model archive |
+| Pick and Place file/ | Component placement data |
+| Source File/ | Editable design and SVG file |
+| README.md | Project documentation |
 
-PCB renders, schematic screenshots, and development
-images will be added here.
+## Bill of Materials (BOM)
 
-## Project Status
+The following table contains the components listed in the project BOM.
 
-Currently under development.
+| Component | Designator | Quantity | LCSC Part | Estimated Unit Price (USD) | Link |
+|---|---|---:|---|---:|---|
+| Push Button 6x6x4mm | KEY1 | 1 | C10850 | $0.10 | [LCSC](https://www.lcsc.com/search?q=C10850) |
+| Arduino Micro | U1 | 1 | N/A | $25.00 | [Arduino](https://store.arduino.cc/products/arduino-micro) |
+| Joystick Module | U2 | 1 | N/A | $1.50 | [Search](https://www.lcsc.com/search?q=joystick) |
+| HC-05 Bluetooth Module | U3 | 1 | N/A | $4.00 | [Search](https://www.lcsc.com/search?q=HC-05) |
+| 2-AA Battery Holder | BT2 | 1 | C5404 | $0.50 | [LCSC](https://www.lcsc.com/search?q=C5404) |
+| Antenna Connector | U4 | 1 | N/A | $0.50 | [Search](https://www.lcsc.com/search?q=antenna%20connector) |
 
-Hardware functionality and wireless communication
-have not yet been verified.
+**Total Component Quantity: 6**
 
-## Future Improvements
+**Estimated Component Subtotal: $31.60 USD**
 
-- Improve enclosure design
-- Add battery status display
-- Improve user interface
-- Perform supervised hardware testing
+The complete BOM file is available here:
 
-## Author
+[Download BOM](BOM/BOM%20file%20.csv)
 
+## How to Download the PCB Design
 
-## License
+### 1. Download the Repository
 
-License information will be added upon project completion.
+- Select **Download ZIP**.
+- Extract the downloaded ZIP file.
+
+### 2. Access the PCB Design Files
+
+Open the `Source File/` folder to access the editable PCB design files.
+
+[View PCB Design Files](Source%20File/)
+
+### 3. Access the Gerber Files
+
+The PCB manufacturing files are available in the following folder:
+
+[View Gerber Files](Gerber%20File/)
+
+### 4. View the PCB Design
+
+The editable design can be viewed using [EasyEDA](https://easyeda.com/).
