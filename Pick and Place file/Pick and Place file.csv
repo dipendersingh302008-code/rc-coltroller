@@ -1,0 +1,7 @@
+﻿Designator	Footprint	Mid X	Mid Y	Ref X	Ref Y	Pad X	Pad Y	Layer	Rotation	Comment
+"BT2"	"BAT-TH_BC2AA"	"102.36mm"	"-16.13mm"	"102.36mm"	"-16.13mm"	"102.36mm"	"-17.4mm"	"B"	"180"	"No.52Section side by side battery box"
+"KEY1"	"SWICHE PULSADOR 6X6X4MM"	"19.65mm"	"33.01mm"	"17.65mm"	"32.89mm"	"22.65mm"	"35.51mm"	"T"	"270"	"touch"
+"U1"	"ARDUINOMICRO"	"37.21mm"	"7.75mm"	"37.21mm"	"7.75mm"	"44.83mm"	"28.07mm"	"T"	"270"	"ARDUINOMICRO"
+"U2"	"JOYSTICK"	"108.97mm"	"16.38mm"	"108.97mm"	"16.38mm"	"107.06mm"	"27.81mm"	"T"	"0"	"JOYSTICK"
+"U3"	"WIRELESS-BLUETOOTH-HC-05"	"73.28mm"	"-6.99mm"	"-28.32mm"	"86.36mm"	"66.93mm"	"-6.99mm"	"T"	"0"	"WIRELESS-BLUETOOTH-HC-05"
+"U4"	"ANTENNA-CONNECTOR-FP"	"54.74mm"	"35.18mm"	"54.74mm"	"35.18mm"	"52.74mm"	"35.18mm"	"T"	"0"	"ANTENNA-CONNECTOR-FP"
